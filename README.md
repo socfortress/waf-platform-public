@@ -7,13 +7,11 @@ management API, and a **React** dashboard.
 This repository contains everything you need to **run** the platform from
 prebuilt container images — no source build required.
 
-## v1.0.46 — Automatic Let’s Encrypt certificates over port 80
+## v1.0.47 — Agentic attack detections
 
-New sites with public DNS hostnames default to Let’s Encrypt. Forward TCP port 80
-to the WAF for certificate issuance and renewal. Port 443 can stay restricted
-to client IPs. [Release v1.0.46](https://github.com/socfortress/waf-platform-public/releases/tag/v1.0.46)
+Sites can now observe ThreatDefence request fingerprints or block high-confidence matches. The pack is off by default. Scanner signatures, AI readers and reported addresses are log-only. [Release v1.0.47](https://github.com/socfortress/waf-platform-public/releases/tag/v1.0.47)
 
-Read the [upgrade notes](docs/releases/v1.0.46.md) and update both the image tag
+Read the [upgrade notes](docs/releases/v1.0.47.md) and update both the image tag
 and Caddy digest. If upgrading from v1.0.43 or older, review the
 [v1.0.44 SMTP changes](docs/releases/v1.0.44.md) before upgrading. For v1.0.40
 or older, also review the
