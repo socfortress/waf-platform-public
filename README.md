@@ -7,11 +7,11 @@ management API, and a **React** dashboard.
 This repository contains everything you need to **run** the platform from
 prebuilt container images — no source build required.
 
-## v1.0.47 — Agentic attack detections
+## v1.0.48 — NemesIIS WAF rule pack
 
-Sites can now observe ThreatDefence request fingerprints or block high-confidence matches. The pack is off by default. Scanner signatures, AI readers and reported addresses are log-only. [Release v1.0.47](https://github.com/socfortress/waf-platform-public/releases/tag/v1.0.47)
+Operators protecting classic ASP.NET sites can now generate two hostname-scoped rules for CVE-2026-142748. Start in observe mode, review matched rule IDs and enable path blocking where appropriate. WebAdmin component references stay log-only. [Pack and installation guide](rule-packs/nemesiis/README.md) · [Release v1.0.48](https://github.com/socfortress/waf-platform-public/releases/tag/v1.0.48)
 
-Read the [upgrade notes](docs/releases/v1.0.47.md) and update both the image tag
+Read the [upgrade notes](docs/releases/v1.0.48.md) and update both the image tag
 and Caddy digest. If upgrading from v1.0.43 or older, review the
 [v1.0.44 SMTP changes](docs/releases/v1.0.44.md) before upgrading. For v1.0.40
 or older, also review the
