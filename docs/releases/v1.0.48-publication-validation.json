@@ -1,0 +1,38 @@
+[
+  {
+    "image": "ghcr.io/socfortress/waf-caddy:1.0.48",
+    "digest": "sha256:c4d68425469684aa8c2ee3657483948a694d9e7b77242c8114d8697c50ee5329",
+    "platform": "linux/amd64",
+    "revision": "bef36272fd28272aa2c7168db8d9220bcbf27dfd",
+    "version": "1.0.48",
+    "anonymous_manifest_and_config_access": true,
+    "matching_aliases": [
+      "latest",
+      "1.0"
+    ]
+  },
+  {
+    "image": "ghcr.io/socfortress/waf-admin-api:1.0.48",
+    "digest": "sha256:57a632abd3e8e77ee80162735ab5f260aedcd456cd1a37aef79ccc97a5c4a18e",
+    "platform": "linux/amd64",
+    "revision": "bef36272fd28272aa2c7168db8d9220bcbf27dfd",
+    "version": "1.0.48",
+    "anonymous_manifest_and_config_access": true,
+    "matching_aliases": [
+      "latest",
+      "1.0"
+    ]
+  },
+  {
+    "image": "ghcr.io/socfortress/waf-admin-ui:1.0.48",
+    "digest": "sha256:b01918db6b5df587b6dea5fb0696320fd82d97272892c54bf3da4d02cdb55aa8",
+    "platform": "linux/amd64",
+    "revision": "bef36272fd28272aa2c7168db8d9220bcbf27dfd",
+    "version": "1.0.48",
+    "anonymous_manifest_and_config_access": true,
+    "matching_aliases": [
+      "latest",
+      "1.0"
+    ]
+  }
+]
